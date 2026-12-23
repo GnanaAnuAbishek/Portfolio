@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" rx="24" fill="#17201E"/>
+  <rect x="54" y="38" width="792" height="444" rx="18" fill="#101514" stroke="#2D3935"/>
+  <path d="M54 56a18 18 0 0 1 18-18h756a18 18 0 0 1 18 18v34H54V56Z" fill="#171E1B"/>
+  <circle cx="78" cy="64" r="5" fill="#E27669"/>
+  <circle cx="96" cy="64" r="5" fill="#C5A15E"/>
+  <circle cx="114" cy="64" r="5" fill="#85AE6C"/>
+  <text x="146" y="68" fill="#8B9992" font-family="Arial,sans-serif" font-size="12">inventory.app</text>
+  <rect x="72" y="108" width="144" height="350" rx="10" fill="#151C19"/>
+  <rect x="91" y="132" width="13" height="13" rx="3" fill="#A3FF4F"/>
+  <text x="113" y="143" fill="#E8EEE9" font-family="Arial,sans-serif" font-size="14" font-weight="700">stockwise</text>
+  <rect x="88" y="170" width="112" height="28" rx="7" fill="#A3FF4F" fill-opacity=".12"/>
+  <rect x="100" y="181" width="8" height="7" rx="2" fill="#A3FF4F"/>
+  <rect x="116" y="182" width="62" height="5" rx="2.5" fill="#D4DDD7"/>
+  <rect x="100" y="222" width="86" height="5" rx="2.5" fill="#46524B"/>
+  <rect x="100" y="248" width="72" height="5" rx="2.5" fill="#37433C"/>
+  <rect x="100" y="274" width="80" height="5" rx="2.5" fill="#37433C"/>
+  <text x="244" y="132" fill="#A1ADA5" font-family="Arial,sans-serif" font-size="12">INVENTORY OVERVIEW</text>
+  <text x="244" y="165" fill="#F0F4F1" font-family="Arial,sans-serif" font-size="23" font-weight="700">Stock at a glance</text>
+  <rect x="244" y="188" width="174" height="88" rx="12" fill="#19221E" stroke="#2C3832"/>
+  <text x="262" y="214" fill="#91A097" font-family="Arial,sans-serif" font-size="10">TOTAL ITEMS</text>
+  <text x="262" y="251" fill="#EEF2EE" font-family="Arial,sans-serif" font-size="27" font-weight="700">1,284</text>
+  <text x="351" y="251" fill="#94D27B" font-family="Arial,sans-serif" font-size="10">+12%</text>
+  <rect x="432" y="188" width="174" height="88" rx="12" fill="#19221E" stroke="#2C3832"/>
+  <text x="450" y="214" fill="#91A097" font-family="Arial,sans-serif" font-size="10">LOW STOCK</text>
+  <text x="450" y="251" fill="#F0C478" font-family="Arial,sans-serif" font-size="27" font-weight="700">08</text>
+  <text x="486" y="251" fill="#9E9685" font-family="Arial,sans-serif" font-size="10">items</text>
+  <rect x="620" y="188" width="202" height="88" rx="12" fill="#34251F" stroke="#553B30"/>
+  <circle cx="646" cy="215" r="8" fill="#FFAA73"/>
+  <text x="663" y="219" fill="#E7B99A" font-family="Arial,sans-serif" font-size="10" font-weight="700">RESTOCK ALERT</text>
+  <text x="642" y="251" fill="#F0E6DF" font-family="Arial,sans-serif" font-size="14" font-weight="700">3 critical items</text>
+  <rect x="244" y="296" width="578" height="154" rx="12" fill="#151C19" stroke="#2C3832"/>
+  <text x="264" y="323" fill="#DCE3DD" font-family="Arial,sans-serif" font-size="12" font-weight="700">Items to reorder</text>
+  <text x="264" y="351" fill="#7E8C82" font-family="Arial,sans-serif" font-size="9">ITEM</text>
+  <text x="502" y="351" fill="#7E8C82" font-family="Arial,sans-serif" font-size="9">IN STOCK</text>
+  <text x="600" y="351" fill="#7E8C82" font-family="Arial,sans-serif" font-size="9">PRIORITY</text>
+  <text x="714" y="351" fill="#7E8C82" font-family="Arial,sans-serif" font-size="9">REORDER</text>
+  <path d="M264 362h538M264 402h538" stroke="#28332D"/>
+  <circle cx="275" cy="382" r="7" fill="#A3FF4F" fill-opacity=".7"/>
+  <text x="291" y="386" fill="#DBE2DC" font-family="Arial,sans-serif" font-size="10">Green tea - 250g</text>
+  <text x="511" y="386" fill="#AEB9B0" font-family="Arial,sans-serif" font-size="10">4 units</text>
+  <rect x="599" y="371" width="52" height="19" rx="9" fill="#A96E35" fill-opacity=".2"/>
+  <text x="610" y="384" fill="#E7B56F" font-family="Arial,sans-serif" font-size="9">CRITICAL</text>
+  <text x="728" y="386" fill="#A3FF4F" font-family="Arial,sans-serif" font-size="10">+16 units</text>
+  <circle cx="275" cy="422" r="7" fill="#BCA6FF" fill-opacity=".75"/>
+  <text x="291" y="426" fill="#DBE2DC" font-family="Arial,sans-serif" font-size="10">Paper filters - 100ct</text>
+  <text x="511" y="426" fill="#AEB9B0" font-family="Arial,sans-serif" font-size="10">9 units</text>
+  <rect x="599" y="411" width="52" height="19" rx="9" fill="#A78BFA" fill-opacity=".18"/>
+  <text x="611" y="424" fill="#C6B3FF" font-family="Arial,sans-serif" font-size="9">LOW</text>
+  <text x="728" y="426" fill="#A3FF4F" font-family="Arial,sans-serif" font-size="10">+11 units</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" rx="24" fill="#192019"/>
+  <rect x="54" y="38" width="792" height="444" rx="18" fill="#101411" stroke="#313B31"/>
+  <path d="M54 56a18 18 0 0 1 18-18h756a18 18 0 0 1 18 18v34H54V56Z" fill="#171D17"/>
+  <circle cx="78" cy="64" r="5" fill="#E27669"/>
+  <circle cx="96" cy="64" r="5" fill="#C5A15E"/>
+  <circle cx="114" cy="64" r="5" fill="#85AE6C"/>
+  <text x="146" y="68" fill="#879183" font-family="Arial,sans-serif" font-size="12">leaf-link.app</text>
+  <rect x="72" y="108" width="142" height="350" rx="10" fill="#151B15"/>
+  <circle cx="94" cy="136" r="10" fill="#A3FF4F"/>
+  <text x="112" y="141" fill="#E9F0E4" font-family="Arial,sans-serif" font-size="15" font-weight="700">leaf-link</text>
+  <rect x="88" y="171" width="106" height="26" rx="7" fill="#A3FF4F" fill-opacity=".12"/>
+  <circle cx="101" cy="184" r="4" fill="#A3FF4F"/>
+  <rect x="113" y="181" width="60" height="6" rx="3" fill="#C5D0BF"/>
+  <rect x="98" y="220" width="78" height="5" rx="2.5" fill="#4B5549"/>
+  <rect x="98" y="246" width="90" height="5" rx="2.5" fill="#384137"/>
+  <rect x="98" y="272" width="70" height="5" rx="2.5" fill="#384137"/>
+  <text x="242" y="132" fill="#A4ADA1" font-family="Arial,sans-serif" font-size="12">FIELD DASHBOARD</text>
+  <text x="242" y="166" fill="#F1F4EE" font-family="Arial,sans-serif" font-size="23" font-weight="700">Plant health overview</text>
+  <rect x="242" y="188" width="270" height="232" rx="13" fill="#192219" stroke="#2B382B"/>
+  <text x="262" y="218" fill="#B5C0B1" font-family="Arial,sans-serif" font-size="12">Latest leaf analysis</text>
+  <circle cx="376" cy="310" r="74" fill="#233523"/>
+  <path d="M378 360c-6-40-4-78 3-112" stroke="#84B96A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M378 302c-44-2-63-25-57-57 32-2 53 16 57 57Z" fill="#A3D57D"/>
+  <path d="M382 282c3-39 24-59 54-57 4 31-15 52-54 57Z" fill="#78B267"/>
+  <path d="M381 333c-34 2-49-14-49-38 25-4 44 10 49 38Z" fill="#8CC573"/>
+  <rect x="530" y="188" width="292" height="106" rx="13" fill="#192219" stroke="#2B382B"/>
+  <circle cx="559" cy="220" r="12" fill="#FFB169" fill-opacity=".18"/>
+  <circle cx="559" cy="220" r="5" fill="#FFB169"/>
+  <text x="581" y="217" fill="#929D8F" font-family="Arial,sans-serif" font-size="11">DETECTION</text>
+  <text x="553" y="251" fill="#F0F3ED" font-family="Arial,sans-serif" font-size="17" font-weight="700">Early blight</text>
+  <text x="553" y="273" fill="#A2AD9D" font-family="Arial,sans-serif" font-size="11">Treatment recommendations ready</text>
+  <rect x="530" y="312" width="292" height="108" rx="13" fill="#192219" stroke="#2B382B"/>
+  <text x="553" y="343" fill="#929D8F" font-family="Arial,sans-serif" font-size="11">HEALTH SCORE</text>
+  <text x="553" y="382" fill="#A3FF4F" font-family="Arial,sans-serif" font-size="30" font-weight="700">82%</text>
+  <rect x="633" y="365" width="160" height="8" rx="4" fill="#2C382C"/>
+  <rect x="633" y="365" width="132" height="8" rx="4" fill="#A3FF4F"/>
+  <text x="633" y="395" fill="#879183" font-family="Arial,sans-serif" font-size="10">Improving this week</text>
+</svg>

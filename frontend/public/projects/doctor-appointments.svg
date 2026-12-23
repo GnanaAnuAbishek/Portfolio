@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <rect width="900" height="520" rx="24" fill="#1B1A24"/>
+  <rect x="54" y="38" width="792" height="444" rx="18" fill="#111116" stroke="#33313C"/>
+  <path d="M54 56a18 18 0 0 1 18-18h756a18 18 0 0 1 18 18v34H54V56Z" fill="#191820"/>
+  <circle cx="78" cy="64" r="5" fill="#E27669"/>
+  <circle cx="96" cy="64" r="5" fill="#C5A15E"/>
+  <circle cx="114" cy="64" r="5" fill="#85AE6C"/>
+  <text x="146" y="68" fill="#928D9D" font-family="Arial,sans-serif" font-size="12">carepoint.app</text>
+  <text x="86" y="133" fill="#BCA6FF" font-family="Arial,sans-serif" font-size="18" font-weight="700">care.</text>
+  <rect x="719" y="110" width="88" height="30" rx="15" fill="#24212E"/>
+  <circle cx="739" cy="125" r="9" fill="#C5B8E8"/>
+  <rect x="755" y="122" width="38" height="5" rx="2.5" fill="#746D82"/>
+  <text x="86" y="184" fill="#F1EEF7" font-family="Arial,sans-serif" font-size="23" font-weight="700">Find your doctor</text>
+  <text x="86" y="206" fill="#918B9B" font-family="Arial,sans-serif" font-size="12">Book trusted care that fits your day.</text>
+  <rect x="86" y="228" width="484" height="214" rx="14" fill="#191820" stroke="#302D3A"/>
+  <text x="108" y="259" fill="#C9C3D0" font-family="Arial,sans-serif" font-size="13" font-weight="700">Available specialists</text>
+  <rect x="108" y="278" width="438" height="68" rx="10" fill="#211F2A"/>
+  <circle cx="145" cy="312" r="22" fill="#3A3448"/>
+  <path d="M132 318c2-10 7-14 13-14s11 4 13 14" fill="#C3A8E8"/>
+  <circle cx="145" cy="304" r="7" fill="#E2C2A8"/>
+  <text x="182" y="306" fill="#F0EDF4" font-family="Arial,sans-serif" font-size="13" font-weight="700">Dr. Maya Raman</text>
+  <text x="182" y="326" fill="#9A93A5" font-family="Arial,sans-serif" font-size="11">Cardiologist · 8 years experience</text>
+  <rect x="466" y="298" width="60" height="28" rx="8" fill="#A78BFA"/>
+  <text x="478" y="316" fill="#17131F" font-family="Arial,sans-serif" font-size="10" font-weight="700">Book</text>
+  <rect x="108" y="360" width="438" height="62" rx="10" fill="#211F2A"/>
+  <circle cx="145" cy="391" r="20" fill="#353D4A"/>
+  <path d="M132 397c2-9 7-13 13-13s11 4 13 13" fill="#8CB7C4"/>
+  <circle cx="145" cy="383" r="7" fill="#DAB99D"/>
+  <text x="182" y="386" fill="#F0EDF4" font-family="Arial,sans-serif" font-size="13" font-weight="700">Dr. Arjun Kumar</text>
+  <text x="182" y="405" fill="#9A93A5" font-family="Arial,sans-serif" font-size="11">Dermatologist · 6 years experience</text>
+  <rect x="590" y="228" width="222" height="214" rx="14" fill="#211F2A" stroke="#383343"/>
+  <text x="612" y="259" fill="#C9C3D0" font-family="Arial,sans-serif" font-size="13" font-weight="700">Your next visit</text>
+  <rect x="612" y="280" width="178" height="70" rx="10" fill="#302A3D"/>
+  <text x="628" y="306" fill="#BCA6FF" font-family="Arial,sans-serif" font-size="10" font-weight="700">THU, 28 NOV</text>
+  <text x="628" y="330" fill="#F0EDF4" font-family="Arial,sans-serif" font-size="15" font-weight="700">10:30 AM</text>
+  <rect x="612" y="366" width="178" height="50" rx="10" fill="#A78BFA" fill-opacity=".12"/>
+  <circle cx="632" cy="391" r="8" fill="#A78BFA"/>
+  <text x="649" y="388" fill="#D9D0EA" font-family="Arial,sans-serif" font-size="10">Appointment</text>
+  <text x="649" y="403" fill="#A7A0B2" font-family="Arial,sans-serif" font-size="9">Confirmed</text>
+</svg>
