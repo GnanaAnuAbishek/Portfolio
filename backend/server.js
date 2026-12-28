@@ -9,7 +9,7 @@ import contactRoutes from './routes/contactRoutes.js'
 import projectRoutes from './routes/projectRoutes.js'
 
 const app = express()
-const port = Number(process.env.PORT) || 5000
+const = Number(process.env.PORT) || 5000
 
 app.disable('x-powered-by')
 app.use(helmet())
