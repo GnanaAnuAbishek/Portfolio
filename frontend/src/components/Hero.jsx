@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 const socials = [
   { label: 'GitHub', href: 'https://github.com/GnanaAnuAbishek', icon: Github },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/gnana-anu-abishek-f-402a4721a/', icon: Linkedin },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/gnana-anu-abishek-f-7931b829a/', icon: Linkedin },
   { label: 'Email', href: 'mailto:anuabishekgnana@gmail.com', icon: Mail },
 ]
 
